@@ -336,6 +336,7 @@ func newWslProcess() (*nvim.Nvim, error) {
 		nvim.ChildProcessCommand("wsl"),
 		nvim.ChildProcessArgs(wslArgs...),
 		nvim.ChildProcessContext(ctx),
+		nvim.ChildProcessDisableEmbed(),
 	)
 }
 
